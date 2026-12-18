@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- TEMPLATE for a new project page. Copy it, rename it (e.g. projectMyThing.html),
+     then replace everything in ALL CAPS. Duplicate a <a class="project-part"> block
+     for each PDF / download / link. -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#d4bcba">
+    <title>Matthew Sherman - PROJECT NAME</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/projects-data.js" defer></script>
+    <script src="js/site.js" defer></script>
+</head>
+<body>
+    <header class="site-nav" data-site-nav></header>
+
+    <main>
+        <h1 class="title title--lg page-title">PROJECT NAME</h1>
+        <div class="subtitle">
+            <p><strong>ONE-LINE HOOK.</strong> A sentence or two of detail.</p>
+        </div>
+        <div class="project-layout">
+            <div class="parts">
+                <!-- Normal link. For a download use: download  (and drop target/rel). -->
+                <a class="project-part" href="links/MYTHING/Main.pdf" target="_blank" rel="noopener">
+                    <!-- Optional thumbnail fit: add fit-contain, fit-fill or fit-top to class="thumb" -->
+                    <div class="thumb"><img src="images/MyThing.png" alt="MyThingThumbnail" loading="lazy"></div>
+                    <div class="part-description">
+                        <div class="part-title">Main Project</div>
+                        <div class="part-stats">Jan 1, 2027 • 5 Minute Read</div>
+                        Short description of this item.
+                    </div>
+                </a>
+            </div>
+            <aside class="about">
+                <h2 class="title title--lg">About</h2>
+                <div class="about-text">
+                    <p>About this project.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer" data-site-footer></footer>
+</body>
+</html>
