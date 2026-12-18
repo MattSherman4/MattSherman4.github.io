@@ -38,6 +38,7 @@ a { color: var(--ink); }
 a:hover { color: var(--ink-hover); }
 
 h1, h2, h3, p { margin-top: 0; }
+h1, h2, .project-title, .part-title { overflow-wrap: anywhere; }
 
 .frank-ruhl-libre {
     font-family: var(--title-font);
@@ -115,9 +116,9 @@ h1, h2, h3, p { margin-top: 0; }
 
 @media (max-width: 639.98px) {
     .site-nav { grid-template-columns: 1fr auto; row-gap: 0.25rem; padding-bottom: 0.5rem; }
-    .site-nav .brand { justify-self: start; text-align: left; }
-    .site-nav .site-button { justify-self: end; padding: 0.1rem 1rem; }
-    .site-nav .site-links { grid-column: 1 / -1; }
+    .site-nav .brand { grid-row: 1; grid-column: 1; justify-self: start; text-align: left; }
+    .site-nav .site-button { grid-row: 1; grid-column: 2; justify-self: end; padding: 0.1rem 1rem; }
+    .site-nav .site-links { grid-row: 2; grid-column: 1 / -1; }
 
     .site-footer { grid-template-columns: 1fr; row-gap: 0.25rem; padding: 0.75rem 1rem; }
     .site-footer .spacer { display: none; }
@@ -158,6 +159,8 @@ h1, h2, h3, p { margin-top: 0; }
     .hero .title { font-size: clamp(2.5rem, 12vw, 4rem); }
     .profile-pic { height: auto; max-height: 45vh; width: auto; max-width: min(80%, 320px); }
     .hero-desc { max-width: 36rem; margin: 0 auto; padding: 0; }
+    .hero-desc .title { text-align: center; }
+    .hero-desc p { margin-right: 0; }
 }
 
 /* ---------- Home: about me ---------- */
@@ -245,7 +248,7 @@ h1, h2, h3, p { margin-top: 0; }
 
 .project-layout {
     display: grid;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     column-gap: 1.5rem;
     max-width: 1280px;
     margin: 0 auto 2rem;
@@ -287,7 +290,7 @@ h1, h2, h3, p { margin-top: 0; }
 .about-text p { margin-bottom: 1rem; }
 
 @media (max-width: 899.98px) {
-    .project-layout { grid-template-columns: 1fr; }
+    .project-layout { grid-template-columns: minmax(0, 1fr); }
     .about { margin-top: 2rem; }
     .about-text { margin: 0 1rem; }
 }
