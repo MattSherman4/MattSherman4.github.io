@@ -9,6 +9,16 @@
 
 window.PROJECTS = [
     {
+        id: "flowchart-maker",
+        title: "Flowchart Maker",
+        skills: "AI • Claude • Project Planning",
+        description: "A great way to plan your next project.",
+        page: "projectFlowchartMaker.html",
+        image: "images/FlowchartMaker.ico",
+        alt: "FlowchartMakerThumbnail",
+        fit: "contain"
+    },
+    {
         id: "mock-draft-simulator",
         title: "Mock Draft Simulator",
         skills: "Tkinter • Software Dev • GUI",
@@ -89,4 +99,4 @@ window.PROJECTS = [
 ];
 
 /* Shown in this order under "Featured Projects" on the home page. */
-window.FEATURED_PROJECT_IDS = ["sprawlball", "transactions-tracker", "site-1"];
+window.FEATURED_PROJECT_IDS = ["sprawlball", "flowchart-maker", "site-1"];
